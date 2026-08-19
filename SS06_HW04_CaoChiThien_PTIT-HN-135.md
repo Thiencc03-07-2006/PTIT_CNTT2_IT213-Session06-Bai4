@@ -1,0 +1,14 @@
+2026-08-19T22:01:30.106+07:00  INFO 19164 --- [rikkeipay] [nio-8080-exec-3] c.r.controller.BankingAgentController    : ============================================================
+2026-08-19T22:01:30.106+07:00  INFO 19164 --- [rikkeipay] [nio-8080-exec-3] c.r.controller.BankingAgentController    : [BankingAgent] New conversation request
+2026-08-19T22:01:30.109+07:00  INFO 19164 --- [rikkeipay] [nio-8080-exec-3] c.r.controller.BankingAgentController    : [BankingAgent] conversationId=test-001
+2026-08-19T22:01:30.110+07:00  INFO 19164 --- [rikkeipay] [nio-8080-exec-3] c.r.controller.BankingAgentController    : [BankingAgent] userPrompt=Chuyển giúp tôi 100k
+2026-08-19T22:01:31.112+07:00  INFO 19164 --- [rikkeipay] [nio-8080-exec-3] c.r.controller.BankingAgentController    : [BankingAgent] Agent response=Bạn muốn chuyển 100.000 VND đến số tài khoản nào và ngân hàng nào?
+2026-08-19T22:01:31.112+07:00  INFO 19164 --- [rikkeipay] [nio-8080-exec-3] c.r.controller.BankingAgentController    : ============================================================
+2026-08-19T22:01:47.351+07:00  INFO 19164 --- [rikkeipay] [nio-8080-exec-9] c.r.controller.BankingAgentController    : ============================================================
+2026-08-19T22:01:47.351+07:00  INFO 19164 --- [rikkeipay] [nio-8080-exec-9] c.r.controller.BankingAgentController    : [BankingAgent] New conversation request
+2026-08-19T22:01:47.351+07:00  INFO 19164 --- [rikkeipay] [nio-8080-exec-9] c.r.controller.BankingAgentController    : [BankingAgent] conversationId=test-001
+2026-08-19T22:01:47.351+07:00  INFO 19164 --- [rikkeipay] [nio-8080-exec-9] c.r.controller.BankingAgentController    : [BankingAgent] userPrompt=Tài khoản nhận là 123456 ngân hàng Techcombank
+2026-08-19T22:01:48.531+07:00  INFO 19164 --- [rikkeipay] [nio-8080-exec-9] c.rikkeipay.service.CoreBankingService   : [CoreBanking] Processing transfer: senderAccountId=ACC-001, receiverAccountNumber=123456, bankCode=TCB, amount=100000
+2026-08-19T22:01:48.533+07:00  INFO 19164 --- [rikkeipay] [nio-8080-exec-9] c.rikkeipay.service.CoreBankingService   : [CoreBanking] Transfer successful. transactionId=TXN-95bc2bff-867b-4eb1-bbbf-d5fee39fe8cd, amount=100000, remainingBalance=4900000
+2026-08-19T22:01:49.789+07:00  INFO 19164 --- [rikkeipay] [nio-8080-exec-9] c.r.controller.BankingAgentController    : [BankingAgent] Agent response=Giao dịch thành công! Mã giao dịch của bạn là TXN-95bc2bff-867b-4eb1-bbbf-d5fee39fe8cd.
+2026-08-19T22:01:49.799+07:00  INFO 19164 --- [rikkeipay] [nio-8080-exec-9] c.r.controller.BankingAgentController    : ============================================================
